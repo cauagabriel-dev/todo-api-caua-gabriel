@@ -18,7 +18,19 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 | Método | Rota | O que faz | Status de sucesso |
 |---|---|---|:---:|
-| GET | /tarefas | _(preencher)_ | 200 |
+| GET | /tarefas | Lista todas as tarefas | 200 |
+| GET | /tarefas/:id | Busca uma tarefa | 200 |
+| POST | /tarefas/ | Cadastra uma tarefa | 201 |
+| PUT | /tarefas/:id | Substitui uma tarefa | 200 |
+| PATCH | /tarefas/:id | Altera uma tarefa | 200 |
+| DELETE | /tarefas/:id | Apaga uma tarefa | 204 |
+| GET | /tarefas?status=fazendo | Filtra por status | 200 |
+| GET | /tarefas?prioridade=alta | Filtra por prioridade | 200 |
+| GET | /categorias | Lista todas as categorias | 200 |
+| GET | /categorias/:id | Busca uma categoria | 200 |
+| POST | /categorias | Cadastra uma categoria | 201 |
+| DELETE | /categorias/:id | Apaga uma categoria vazia | 204 |
+
 
 ## Diagrama de classes
 
