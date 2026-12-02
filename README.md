@@ -65,10 +65,12 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 ![Quadro no fim do Sprint 2](docs/sprint2-fim.png)
 
-**Placar do `npm run conferir`:** Sprint 1: _(preencher)_ de 14 · Sprint 2: _(preencher)_ de 8 · Bônus: _(preencher)_ de 5
+**Placar do `npm run conferir`:** Sprint 1: 14 de 14 · Sprint 2: 8 de 8 · Bônus: 5 de 5
 
 ## Reflexão final
 
-- **O que aprendi:** _(preencher)_
-- **O que foi mais difícil:** _(preencher)_
-- **O que eu faria diferente:** _(preencher)_
+- **O que aprendi:** Aprendi a estruturar uma API do zero utilizando Node.js, Express e MySQL seguindo o padrão MVC. Também entendi na prática como organizar as responsabilidades entre rotas, controladores e modelos, além de trabalhar com relacionamentos entre tabelas no banco de dados (tarefas e categorias) e aplicar boas práticas nos retornos de status HTTP.
+
+- **O que foi mais difícil:** A parte mais desafiadora para mim foi lidar com o relacionamento entre tarefas e categorias na Sprint 2, para que as validações funcionassem corretamente, além de passar todas as mesmas nos testes do script de conferência.
+
+- **O que eu faria diferente:** Começaria planejando a estrutura do banco de dados e os relacionamentos já no início do projeto para evitar ter que recalcular controladores da Sprint 1 na Sprint 2.
