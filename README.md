@@ -30,7 +30,8 @@ _(Sprint 2: uma linha para cada rota da API)_
 | GET | /categorias/:id | Busca uma categoria | 200 |
 | POST | /categorias | Cadastra uma categoria | 201 |
 | DELETE | /categorias/:id | Apaga uma categoria vazia | 204 |
-
+| PUT | /categorias/:id | Substitui o nome da categoria | 200 |
+| PATCH | /categorias/:id | Altera o nome da categoria | 200 |
 
 ## Diagrama de classes
 

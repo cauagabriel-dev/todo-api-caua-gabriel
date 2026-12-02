@@ -11,4 +11,7 @@ router.get("/:id", validarId, categoriaController.buscarPorId);
 router.post("/", categoriaController.criar);
 router.delete("/:id", validarId, categoriaController.deletar);
 
+router.put("/:id", validarId, categoriaController.atualizar);
+router.patch("/:id", validarId, categoriaController.atualizar);
+
 module.exports = router;
