@@ -48,7 +48,6 @@ async function atualizarTarefa(id, dados) {
     [dados.titulo, dados.prioridade, dados.status, dados.categoria_id ?? null, id]
   );
   if (resultado.affectedRows === 0) return null;
-  if (dados.categoria_id !== undefined) tarefa.categoria_id = dados.categoria_id;
 
   return await buscarTarefaPorId(id);
 }
